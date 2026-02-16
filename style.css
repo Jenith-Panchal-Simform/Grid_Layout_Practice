@@ -36,5 +36,17 @@ main{
     grid-column-start: 2;
     grid-column-end: 5;
     background-color: bisque;
-text-align: center;
+    text-align: center;
+}
+article{
+    text-align: center;
+}
+.content1{
+    background-color: blue;
+}
+.content2{
+    background-color: brown;
+}
+.content3{
+    background-color: yellow;
 }
