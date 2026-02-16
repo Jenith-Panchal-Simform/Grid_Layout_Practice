@@ -58,3 +58,21 @@ footer
     text-align: center;
     background-color: aquamarine;
 }
+
+@media screen and (max-width: 500px)
+{
+    /* body{
+        background-color: red;
+    } */
+    .container
+    {
+        /* background-color: black; */
+        grid-template-columns: 1fr;
+        grid-template-rows: 0.2fr 0.2fr 1fr 0.7fr 0.7fr 0.7fr 0.5fr;
+    }
+    nav,aside,main,footer,.content1,.content2,.content3{
+        grid-column-start:1 ;
+        grid-column-end: -1;
+        grid-row: auto;
+    }
+}
