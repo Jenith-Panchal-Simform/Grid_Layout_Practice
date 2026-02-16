@@ -5,9 +5,9 @@
 }
 body{
     font-weight: 600;
+    text-align: center;
 }
 .container{
-    /* background-color: aqua; */
     height:99vh;
     display: grid;
     gap:5px;
@@ -22,21 +22,16 @@ nav{
     grid-column-start: 1;
     grid-column-end: 5;
     background-color: blue;
-    text-align: center;
-
-    /* height:5vh; */
 }
 aside{
     grid-row-start:2 ;
     grid-row-end:5 ;
     background-color: blueviolet;
-    text-align: center;
 }
 main{
     grid-column-start: 2;
     grid-column-end: 5;
     background-color: bisque;
-    text-align: center;
 }
 article{
     text-align: center;
@@ -61,12 +56,8 @@ footer
 
 @media screen and (max-width: 500px)
 {
-    /* body{
-        background-color: red;
-    } */
     .container
     {
-        /* background-color: black; */
         grid-template-columns: 1fr;
         grid-template-rows: 0.2fr 0.2fr 1fr 0.7fr 0.7fr 0.7fr 0.5fr;
     }
