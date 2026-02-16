@@ -50,3 +50,11 @@ article{
 .content3{
     background-color: yellow;
 }
+
+footer
+{
+    grid-column-start: 2;
+    grid-column-end: 5;
+    text-align: center;
+    background-color: aquamarine;
+}
