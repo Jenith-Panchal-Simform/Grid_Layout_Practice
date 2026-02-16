@@ -32,3 +32,9 @@ aside{
     background-color: blueviolet;
     text-align: center;
 }
+main{
+    grid-column-start: 2;
+    grid-column-end: 5;
+    background-color: bisque;
+text-align: center;
+}
