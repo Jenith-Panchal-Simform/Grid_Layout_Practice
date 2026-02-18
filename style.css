@@ -43,3 +43,15 @@ header{
         height: calc(95vh - 80%);
     }
 }
+@media (max-width:500px)
+{
+    #content-wrapper{
+       flex-direction: column;
+       aside{
+        flex-grow: 0.5;
+       }
+       .article-wrapper{
+        flex-direction: column;
+       }
+    }
+}
